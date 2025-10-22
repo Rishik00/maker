@@ -1,0 +1,17 @@
+[project]
+name = "maker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "typer>=0.20.0",
+]
+
+[project.scripts]
+maker = "maker.main:app"
+
+[tool.uv.workspace]
+members = [
+    "maker/simple_dimple/src",
+]
